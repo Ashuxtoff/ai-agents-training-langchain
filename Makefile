@@ -2,15 +2,15 @@
 
 # Установка зависимостей
 install:
-	pip install -r requirements.txt
+	venv/bin/pip install -r requirements.txt
 
-# Запуск бота (пример, нужно будет обновить после создания бота)
+# Запуск бота
 run:
-	python bot.py
+	venv/bin/python bot.py
 
 # Тестирование (пример, нужно будет обновить после создания тестов)
 test:
-	python -m pytest
+	venv/bin/python -m pytest
 
 # Очистка временных файлов
 clean:
